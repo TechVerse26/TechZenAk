@@ -11,7 +11,7 @@
 window.QR_APP_CONFIG = {
   appName: 'কুরআন বাংলা',
   appNameEn: 'Quran Bangla',
-  siteUrl: 'https://quranbangla.vercel.app',
+  siteUrl: 'https://quran.imrantech.cyou',
   supportEmail: 'info.qb.apps@gmail.com',
   developerName: 'Imran Ahmed'
 };
